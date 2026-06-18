@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login | MJ Mechanical</title>
+  <meta name="description" content="Staff login for the MJ Mechanical admin dashboard.">
+  <meta name="keywords" content="car service Hobart, mechanic South Hobart, car repairs Tasmania, roadworthy inspection, brake repairs, logbook service, MJ Mechanical">
+  <meta name="author" content="MJ Mechanical">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="business.business">
+  <meta property="og:title" content="Admin Login | MJ Mechanical">
+  <meta property="og:description" content="Staff login for the MJ Mechanical admin dashboard.">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23081627'/%3E%3Ctext x='50' y='68' font-size='55' fill='%23d9a321' text-anchor='middle' font-family='Arial' font-weight='bold'%3EM%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-page">
+  <div id="preloader" aria-hidden="true">
+    <div class="loader-ring"><i class="fa-solid fa-gear"></i></div>
+  </div>
+
+
+  <div class="admin-login-wrap">
+    <div class="admin-login-card">
+      <span class="brand-mark"><i class="fa-solid fa-gear"></i></span>
+      <h2>Admin Login</h2>
+      <p class="subtitle">MJ Mechanical staff dashboard &mdash; authorised access only</p>
+
+      <form id="adminLoginForm" novalidate>
+        <input type="text" class="form-control" id="adminUser" placeholder="Username" autocomplete="username" required>
+        <input type="password" class="form-control" id="adminPass" placeholder="Password" autocomplete="current-password" required>
+        <p id="loginError"></p>
+        <button type="submit" class="btn btn-gold-fill w-100 justify-content-center"><i class="fa-solid fa-right-to-bracket"></i> Login</button>
+      </form>
+
+      <p class="login-note">Demo credentials: <strong>admin</strong> / <strong>MJMechanical@2026</strong> (set in config.js). This is a client-side demo gate, not production-grade authentication.</p>
+      <p class="login-note"><a href="index.html"><i class="fa-solid fa-arrow-left"></i> Back to website</a></p>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
